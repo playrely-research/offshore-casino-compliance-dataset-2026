@@ -1,0 +1,674 @@
+{
+  "dataset": "offshore-casino-compliance-dataset-2026",
+  "snapshot_date": "2026-12-01",
+  "publisher": "Playrely",
+  "author": "Julius van Veen",
+  "methodology_url": "https://playrely.com/how-we-review/",
+  "homepage_url": "https://playrely.com/",
+  "license": "CC-BY-4.0",
+  "scale": "0-10, one decimal",
+  "weights": {
+    "payout_reliability_and_complaints": 0.3,
+    "licensing_and_trust": 0.2,
+    "bonus_fairness": 0.15,
+    "games_and_software": 0.15,
+    "banking": 0.1,
+    "support_and_rg_tools": 0.1
+  },
+  "filter_rule": "pass if rating >= 6.0 and filter_reason is null",
+  "counts": {
+    "casinos": 72,
+    "pass": 41,
+    "fail": 31
+  },
+  "casinos": [
+    {
+      "name": "7Bit Casino",
+      "slug": "7bit-casino",
+      "rating": 8.6,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/7bit-casino/"
+    },
+    {
+      "name": "Slots Gallery Casino",
+      "slug": "slots-gallery-casino",
+      "rating": 8.4,
+      "filter": "fail",
+      "filter_reason": "self_exclusion",
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/slots-gallery-casino/"
+    },
+    {
+      "name": "RollXO Casino",
+      "slug": "rollxo-casino",
+      "rating": 8.3,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/rollxo-casino/"
+    },
+    {
+      "name": "Richard Casino",
+      "slug": "richard-casino",
+      "rating": 7.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/richard-casino/"
+    },
+    {
+      "name": "CrocoSlots Casino",
+      "slug": "crocoslots-casino",
+      "rating": 7.6,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/crocoslots-casino/"
+    },
+    {
+      "name": "Legiano Casino",
+      "slug": "legiano-casino",
+      "rating": 7.6,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/legiano-casino/"
+    },
+    {
+      "name": "FelixSpin Casino",
+      "slug": "felixspin-casino",
+      "rating": 7.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/felixspin-casino/"
+    },
+    {
+      "name": "StayCasino",
+      "slug": "staycasino",
+      "rating": 7.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/staycasino/"
+    },
+    {
+      "name": "Boho Casino",
+      "slug": "boho-casino",
+      "rating": 7.4,
+      "filter": "fail",
+      "filter_reason": "self_exclusion",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/boho-casino/"
+    },
+    {
+      "name": "Carlo Spin Casino",
+      "slug": "carlo-spin-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/carlo-spin-casino/"
+    },
+    {
+      "name": "CasaBet Casino",
+      "slug": "casabet-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/casabet-casino/"
+    },
+    {
+      "name": "Fastpay Casino",
+      "slug": "fastpay-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/fastpay-casino/"
+    },
+    {
+      "name": "iWild Casino",
+      "slug": "iwild-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/iwild-casino/"
+    },
+    {
+      "name": "Lucky7even Casino",
+      "slug": "lucky7even-casino",
+      "rating": 7.4,
+      "filter": "fail",
+      "filter_reason": "self_exclusion",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/lucky7even-casino/"
+    },
+    {
+      "name": "Nine Casino",
+      "slug": "nine-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/nine-casino/"
+    },
+    {
+      "name": "Run4Win Casino",
+      "slug": "run4win-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/run4win-casino/"
+    },
+    {
+      "name": "SmokAce Casino",
+      "slug": "smokace-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/smokace-casino/"
+    },
+    {
+      "name": "VinciSpin Casino",
+      "slug": "vincispin-casino",
+      "rating": 7.4,
+      "filter": "fail",
+      "filter_reason": "licence_contested",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/vincispin-casino/"
+    },
+    {
+      "name": "Wanted Win Casino",
+      "slug": "wanted-win-casino",
+      "rating": 7.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/wanted-win-casino/"
+    },
+    {
+      "name": "NeedForSlots Casino",
+      "slug": "needforslots-casino",
+      "rating": 7.2,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/needforslots-casino/"
+    },
+    {
+      "name": "Rollero Casino",
+      "slug": "rollero-casino",
+      "rating": 7.2,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/rollero-casino/"
+    },
+    {
+      "name": "Spinmama Casino",
+      "slug": "spinmama-casino",
+      "rating": 7.2,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/spinmama-casino/"
+    },
+    {
+      "name": "SlotLords Casino",
+      "slug": "slotlords-casino",
+      "rating": 7.0,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/slotlords-casino/"
+    },
+    {
+      "name": "Slotozen Casino",
+      "slug": "slotozen-casino",
+      "rating": 7.0,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/slotozen-casino/"
+    },
+    {
+      "name": "Spin Samurai Casino",
+      "slug": "spin-samurai-casino",
+      "rating": 7.0,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spin-samurai-casino/"
+    },
+    {
+      "name": "Spinaconda Casino",
+      "slug": "spinaconda-casino",
+      "rating": 6.9,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spinaconda-casino/"
+    },
+    {
+      "name": "CatCasino",
+      "slug": "catcasino",
+      "rating": 6.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/catcasino/"
+    },
+    {
+      "name": "Gamblezen Casino",
+      "slug": "gamblezen-casino",
+      "rating": 6.8,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/gamblezen-casino/"
+    },
+    {
+      "name": "HellSpin Casino",
+      "slug": "hellspin-casino",
+      "rating": 6.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/hellspin-casino/"
+    },
+    {
+      "name": "LevelUp Casino",
+      "slug": "levelup-casino",
+      "rating": 6.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/levelup-casino/"
+    },
+    {
+      "name": "Lolly Spins Casino",
+      "slug": "lolly-spins-casino",
+      "rating": 6.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/lolly-spins-casino/"
+    },
+    {
+      "name": "Lucky Dreams Casino",
+      "slug": "lucky-dreams-casino",
+      "rating": 6.8,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/lucky-dreams-casino/"
+    },
+    {
+      "name": "PlayJonny Casino",
+      "slug": "playjonny-casino",
+      "rating": 6.8,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/playjonny-casino/"
+    },
+    {
+      "name": "PlayMojo Casino",
+      "slug": "playmojo-casino",
+      "rating": 6.8,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/playmojo-casino/"
+    },
+    {
+      "name": "SpinGranny Casino",
+      "slug": "spingranny-casino",
+      "rating": 6.8,
+      "filter": "fail",
+      "filter_reason": "self_exclusion",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spingranny-casino/"
+    },
+    {
+      "name": "Stelario Casino",
+      "slug": "stelario-casino",
+      "rating": 6.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/stelario-casino/"
+    },
+    {
+      "name": "Zoome Casino",
+      "slug": "zoome-casino",
+      "rating": 6.8,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/zoome-casino/"
+    },
+    {
+      "name": "AvoCasino",
+      "slug": "avocasino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/avocasino/"
+    },
+    {
+      "name": "BDM Bet Casino",
+      "slug": "bdm-bet-casino",
+      "rating": 6.5,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-11-13",
+      "review_url": "https://playrely.com/casino/bdm-bet-casino/"
+    },
+    {
+      "name": "BetFlare Casino",
+      "slug": "betflare-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-13",
+      "review_url": "https://playrely.com/casino/betflare-casino/"
+    },
+    {
+      "name": "BetOnRed Casino",
+      "slug": "betonred-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/betonred-casino/"
+    },
+    {
+      "name": "HeroSpin Casino",
+      "slug": "herospin-casino",
+      "rating": 6.5,
+      "filter": "fail",
+      "filter_reason": "self_exclusion",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/herospin-casino/"
+    },
+    {
+      "name": "OscarSpin Casino",
+      "slug": "oscarspin-casino",
+      "rating": 6.5,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/oscarspin-casino/"
+    },
+    {
+      "name": "Rockstar Casino",
+      "slug": "rockstar-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/rockstar-casino/"
+    },
+    {
+      "name": "Roulettino Casino",
+      "slug": "roulettino-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-13",
+      "review_url": "https://playrely.com/casino/roulettino-casino/"
+    },
+    {
+      "name": "Spinko Casino",
+      "slug": "spinko-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spinko-casino/"
+    },
+    {
+      "name": "Spinmaya Casino",
+      "slug": "spinmaya-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spinmaya-casino/"
+    },
+    {
+      "name": "SpinMills Casino",
+      "slug": "spinmills-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spinmills-casino/"
+    },
+    {
+      "name": "SpinWinera Casino",
+      "slug": "spinwinera-casino",
+      "rating": 6.5,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/spinwinera-casino/"
+    },
+    {
+      "name": "Wild Tokyo Casino",
+      "slug": "wild-tokyo-casino",
+      "rating": 6.5,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/wild-tokyo-casino/"
+    },
+    {
+      "name": "BitKingz Casino",
+      "slug": "bitkingz-casino",
+      "rating": 6.4,
+      "filter": "fail",
+      "filter_reason": "payout_pattern",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/bitkingz-casino/"
+    },
+    {
+      "name": "Goldzino Casino",
+      "slug": "goldzino-casino",
+      "rating": 6.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/goldzino-casino/"
+    },
+    {
+      "name": "RioAce Casino",
+      "slug": "rioace-casino",
+      "rating": 6.4,
+      "filter": "fail",
+      "filter_reason": "verdict_warning",
+      "record_updated": "2026-11-13",
+      "review_url": "https://playrely.com/casino/rioace-casino/"
+    },
+    {
+      "name": "SlotsGem Casino",
+      "slug": "slotsgem-casino",
+      "rating": 6.4,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/slotsgem-casino/"
+    },
+    {
+      "name": "Spinbara Casino",
+      "slug": "spinbara-casino",
+      "rating": 6.4,
+      "filter": "fail",
+      "filter_reason": "self_exclusion",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/spinbara-casino/"
+    },
+    {
+      "name": "Just Casino",
+      "slug": "just-casino",
+      "rating": 6.2,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-13",
+      "review_url": "https://playrely.com/casino/just-casino/"
+    },
+    {
+      "name": "Ritzo Casino",
+      "slug": "ritzo-casino",
+      "rating": 6.2,
+      "filter": "pass",
+      "filter_reason": null,
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/ritzo-casino/"
+    },
+    {
+      "name": "SlotRush Casino",
+      "slug": "slotrush-casino",
+      "rating": 6.0,
+      "filter": "fail",
+      "filter_reason": "licence_not_confirmed",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/slotrush-casino/"
+    },
+    {
+      "name": "StoneVegas Casino",
+      "slug": "stonevegas-casino",
+      "rating": 5.8,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/stonevegas-casino/"
+    },
+    {
+      "name": "21bit Casino",
+      "slug": "21bit-casino",
+      "rating": 5.5,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/21bit-casino/"
+    },
+    {
+      "name": "NovaDreams Casino",
+      "slug": "novadreams-casino",
+      "rating": 5.5,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/novadreams-casino/"
+    },
+    {
+      "name": "SpinFin Casino",
+      "slug": "spinfin-casino",
+      "rating": 5.5,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/spinfin-casino/"
+    },
+    {
+      "name": "SpinPanda Casino",
+      "slug": "spinpanda-casino",
+      "rating": 5.5,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/spinpanda-casino/"
+    },
+    {
+      "name": "SpinRise Casino",
+      "slug": "spinrise-casino",
+      "rating": 5.5,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/spinrise-casino/"
+    },
+    {
+      "name": "JeetCity Casino",
+      "slug": "jeetcity-casino",
+      "rating": 5.4,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-12-01",
+      "review_url": "https://playrely.com/casino/jeetcity-casino/"
+    },
+    {
+      "name": "TikiTaka Casino",
+      "slug": "tikitaka-casino",
+      "rating": 5.4,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/tikitaka-casino/"
+    },
+    {
+      "name": "WinBeatz Casino",
+      "slug": "winbeatz-casino",
+      "rating": 5.4,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-11-13",
+      "review_url": "https://playrely.com/casino/winbeatz-casino/"
+    },
+    {
+      "name": "SG Casino",
+      "slug": "sg-casino",
+      "rating": 5.2,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/sg-casino/"
+    },
+    {
+      "name": "PalmSlots Casino",
+      "slug": "palmslots-casino",
+      "rating": 4.5,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/palmslots-casino/"
+    },
+    {
+      "name": "CaZeus Casino",
+      "slug": "cazeus-casino",
+      "rating": 4.2,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/cazeus-casino/"
+    },
+    {
+      "name": "Ragnaro Casino",
+      "slug": "ragnaro-casino",
+      "rating": 4.1,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-11-07",
+      "review_url": "https://playrely.com/casino/ragnaro-casino/"
+    },
+    {
+      "name": "UnlimLuck Casino",
+      "slug": "unlimluck-casino",
+      "rating": 3.1,
+      "filter": "fail",
+      "filter_reason": "score_below_6",
+      "record_updated": "2026-07-12",
+      "review_url": "https://playrely.com/casino/unlimluck-casino/"
+    }
+  ]
+}
